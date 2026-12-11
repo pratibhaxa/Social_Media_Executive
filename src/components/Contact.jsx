@@ -43,14 +43,6 @@ export default function Contact() {
               <span aria-hidden="true">↗</span>
             </a>
 
-            <a href={personalInfo.phoneHref} className="contact-item">
-              <div>
-                <span className="contact-item-label">Phone</span>
-                <span className="contact-item-value">{personalInfo.phone}</span>
-              </div>
-              <span aria-hidden="true">↗</span>
-            </a>
-
             <a
               href={personalInfo.linkedin}
               target="_blank"

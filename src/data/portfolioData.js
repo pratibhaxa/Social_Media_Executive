@@ -15,8 +15,6 @@ export const personalInfo = {
   professionalTitle: 'Social Media Marketing | AI Content Creator | Digital Marketing',
   location: 'India',
   email: 'pratibha.webdev@gmail.com',
-  phone: '+91 9776313563',
-  phoneHref: 'tel:+919776313563',
   linkedin: 'https://www.linkedin.com/in/pradhanpratibha/',
   github: 'https://github.com/pratibhaxa',
 };
