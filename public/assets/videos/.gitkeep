@@ -1,0 +1,3 @@
+# Video Assets Folder
+
+Drop `.mp4` or `.webm` short-form clips here, then reference them in `src/data/portfolioData.js` using `videoSrc: '/assets/videos/your-clip.mp4'`.

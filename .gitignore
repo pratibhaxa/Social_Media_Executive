@@ -1,0 +1,14 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+
+# Environment & OS files
+.env
+.env.local
+.DS_Store
+
+# Logs
+npm-debug.log*
+*.log
