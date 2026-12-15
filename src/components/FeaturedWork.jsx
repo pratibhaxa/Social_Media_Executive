@@ -234,8 +234,7 @@ export default function FeaturedWork() {
                 </a>
               ) : (
                 <span style={{ fontSize: '0.86rem', color: '#52504B' }}>
-                  Placeholder link — update <code>liveUrl</code> in{' '}
-                  <code>src/data/portfolioData.js</code> when ready to publish.
+                  Full reel links and campaign samples available upon request.
                 </span>
               )}
 

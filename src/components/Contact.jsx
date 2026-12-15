@@ -21,6 +21,16 @@ export default function Contact() {
               Have a Project or <span className="serif-italic">Opportunity</span> in Mind?
             </h2>
             <p className="contact-supporting">{contactData.supportingText}</p>
+            <p
+              style={{
+                margin: '-1rem 0 1.75rem',
+                fontSize: '0.86rem',
+                color: '#B8B5AE',
+                letterSpacing: '0.03em',
+              }}
+            >
+              <strong style={{ color: '#F7F5F0' }}>Languages:</strong> {contactData.languages}
+            </p>
 
             <a
               href={`mailto:${personalInfo.email}?subject=Creative%20Portfolio%20Inquiry`}

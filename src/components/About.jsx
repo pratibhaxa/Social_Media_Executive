@@ -1,5 +1,5 @@
 import React from 'react';
-import { aboutData } from '../data/portfolioData';
+import { aboutData, personalInfo } from '../data/portfolioData';
 import { useReveal } from '../utils/useReveal';
 
 export default function About() {
@@ -19,6 +19,15 @@ export default function About() {
           <h2 className="section-heading">
             A Little <span className="serif-italic">About</span> Me.
           </h2>
+          {personalInfo.photo?.src && (
+            <div className="about-portrait">
+              <img
+                src={personalInfo.photo.src}
+                alt={personalInfo.photo.alt}
+                loading="lazy"
+              />
+            </div>
+          )}
           <blockquote className="about-pullquote">
             “Bridging production craft and creative storytelling to build social-first
             experiences that resonate.”

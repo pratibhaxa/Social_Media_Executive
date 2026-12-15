@@ -770,6 +770,23 @@ button {
   }
 }
 
+.about-portrait {
+  margin-top: 1.75rem;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  border: 1px solid var(--border-light);
+  background-color: var(--bg-soft);
+  aspect-ratio: 4 / 5;
+  max-width: 360px;
+}
+
+.about-portrait img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+}
+
 .about-pullquote {
   margin-top: 1.5rem;
   padding: 1.35rem 1.5rem;
@@ -1279,10 +1296,16 @@ button {
   gap: 1.25rem;
 }
 
-@media (min-width: 880px) {
+@media (min-width: 720px) {
   .capabilities-grid {
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
+  }
+}
+
+@media (min-width: 1140px) {
+  .capabilities-grid {
+    grid-template-columns: repeat(4, 1fr);
   }
 }
 

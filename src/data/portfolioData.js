@@ -17,6 +17,10 @@ export const personalInfo = {
   email: 'pratibha.webdev@gmail.com',
   linkedin: 'https://www.linkedin.com/in/pradhanpratibha/',
   github: 'https://github.com/pratibhaxa',
+  photo: {
+    src: '/assets/profile.png',
+    alt: 'Pratibha Pradhan — Social Media Marketing & AI Content Creator',
+  },
 };
 
 export const navigationLinks = [
@@ -58,7 +62,7 @@ export const heroData = {
       tag: 'AI Characters',
       title: 'Character-Driven Reels',
       subtitle: 'Visual consistency & dialogue',
-      image: '/assets/projects/ai-social-character.jpg',
+      image: '/assets/hero/tile-ai-character.jpg',
       alt: 'Stylized AI-generated creative character in cinematic warm studio lighting',
       accent: 'lavender',
     },
@@ -67,26 +71,26 @@ export const heroData = {
       tag: 'Short-Form Video',
       title: 'AI Video Production',
       subtitle: 'Concept to final cut',
-      image: '/assets/hero/hero-studio-prism.jpg',
+      image: '/assets/hero/tile-video-production.jpg',
       alt: 'Creative studio composition evoking short-form video production and light',
       accent: 'lime',
     },
     {
-      id: 'tile-storytelling',
-      tag: 'Storytelling',
-      title: 'StickMan-MD',
-      subtitle: 'Relatable everyday stories',
-      image: '/assets/projects/stickman-md.jpg',
-      alt: 'Minimalist ink stick-figure storytelling artwork on warm textured paper',
+      id: 'tile-hook-pacing',
+      tag: 'Hook & Pacing',
+      title: 'Short-Form Editing',
+      subtitle: 'Retention-focused CapCut edits',
+      image: '/assets/hero/tile-editing-timeline.jpg',
+      alt: 'Short-form visual pacing and retention-focused editing aesthetic',
       accent: 'offwhite',
     },
     {
-      id: 'tile-social-clips',
-      tag: 'Creative Clips',
-      title: 'Clip-Tales',
-      subtitle: 'Narrative short experiments',
-      image: '/assets/projects/clip-tales.jpg',
-      alt: 'Atmospheric storyboard frames representing short-form narrative clips',
+      id: 'tile-brand-presence',
+      tag: 'Brand Presence',
+      title: '3RootRealty',
+      subtitle: 'Digital brand & web architecture',
+      image: '/assets/hero/tile-brand-web.jpg',
+      alt: 'Modern architectural visual presentation for the 3RootRealty digital brand',
       accent: 'dark',
     },
   ],
@@ -96,7 +100,7 @@ export const aboutData = {
   eyebrow: '01 / PROFILE',
   heading: 'A Little About Me.',
   paragraphs: [
-    "I'm a digital-focused professional with approximately four years of overall professional experience across digital products, online platforms and independent creative projects.",
+    "I'm a digital-focused professional with 3.8+ years of overall professional experience across digital products, online platforms and independent creative projects.",
     'My interests have evolved towards social media, AI-powered content creation and digital marketing.',
     'I enjoy developing content ideas, experimenting with AI image and video generation, writing engaging scripts and exploring ways to turn creative concepts into compelling digital experiences.',
     'My combination of technical understanding and creative thinking allows me to approach digital content from both a production and user-experience perspective.',
@@ -104,7 +108,7 @@ export const aboutData = {
   highlights: [
     {
       title: 'Digital experience',
-      detail: 'Grounded in ~4 years of building and shaping user-facing online products.',
+      detail: 'Grounded in 3.8+ years of building and shaping user-facing online products.',
     },
     {
       title: 'AI-powered creativity',
@@ -127,8 +131,7 @@ export const aboutData = {
  * To update any project:
  * - Replace `image` with your image file in /public/assets/projects/
  * - Optionally add `videoSrc: '/assets/videos/my-reel.mp4'` for inline/modal video playback
- * - Replace `liveUrl` with your actual Instagram / YouTube / Website URL
- * - Set `isPlaceholderUrl: false` once a live URL is added
+ * - Replace `liveUrl` with your actual Instagram / Website URL
  */
 export const featuredProjects = [
   {
@@ -137,92 +140,71 @@ export const featuredProjects = [
     category: 'AI-POWERED SOCIAL MEDIA CONTENT',
     title: 'AI Character Storytelling & Reels',
     platform: 'Instagram',
-    format: 'Short-Form Reels • Visual Series',
+    format: 'Short-Form Reels • Character Series',
     description:
-      'Development of AI-generated short-form storytelling concepts and visual content for social media.',
+      'Conceptualized and produced AI-generated short-form storytelling reels, trend-aligned video ideas, and dialogue-driven scripts tailored for audience retention.',
     showcase: [
       'AI-generated characters',
-      'Reel concepts',
-      'Scriptwriting',
+      'Multi-frame visual continuity',
       'Dialogue-driven storytelling',
-      'Visual consistency',
-      'AI video generation workflow',
+      'Hook & retention strategy',
+      'Prompt direction',
+      'AI video workflow',
     ],
-    image: '/assets/projects/ai-social-character.jpg',
+    image: '/assets/projects/project-ai-reels.jpg',
     imageAlt: 'AI-generated character portrait designed for Instagram short-form storytelling',
-    videoSrc: '', // Optional: e.g. '/assets/videos/instagram-reel-01.mp4'
-    liveUrl: '', // Placeholder: add Instagram profile or reel URL here
-    urlPlaceholderLabel: 'Instagram Link Placeholder — Add Reel / Profile URL',
+    videoSrc: '',
+    liveUrl: '',
+    urlPlaceholderLabel: 'Instagram Showcase — Available Upon Request',
     accentColor: 'lavender',
     featured: true,
   },
   {
     id: 'project-02',
     number: '02',
-    category: 'YOUTUBE SHORT-FORM CONTENT',
-    title: 'StickMan-MD',
-    platform: 'YouTube',
-    format: 'YouTube Shorts • Illustrated Narrative',
+    category: 'SHORT-FORM PRODUCTION & GRAPHICS',
+    title: 'Hook Scripting, Pacing & Cover Design',
+    platform: 'Instagram Reels',
+    format: 'Reels Editing • Visual Packaging',
     description:
-      'Short-form storytelling focused on relatable situations, life lessons and everyday social experiences.',
+      'End-to-end short-form creative execution covering hook scripting, fast-paced rhythm edits in CapCut, custom cover graphics in Canva, and A/B hook and thumbnail testing.',
     showcase: [
-      'Video concepts',
-      'Short-form scripts',
-      'Storytelling',
-      'Visual content development',
+      'Hook & retention scripting',
+      'CapCut pacing & cuts',
+      'Canva cover graphics',
+      'A/B hook & thumbnail testing',
+      'Content calendars',
+      'Caption & hashtag strategy',
     ],
-    image: '/assets/projects/stickman-md.jpg',
-    imageAlt: 'Minimalist stick-figure storytelling illustration for StickMan-MD YouTube project',
-    videoSrc: '', // Optional: e.g. '/assets/videos/stickman-md-short.mp4'
-    liveUrl: '', // Placeholder: add StickMan-MD YouTube channel URL here
-    urlPlaceholderLabel: 'YouTube Channel Placeholder — Add StickMan-MD URL',
+    image: '/assets/projects/project-hooks-canva.jpg',
+    imageAlt: 'Creative studio composition representing short-form Reels editing and visual packaging',
+    videoSrc: '',
+    liveUrl: '',
+    urlPlaceholderLabel: 'Reel Samples — Available Upon Request',
     accentColor: 'lime',
     featured: true,
   },
   {
     id: 'project-03',
     number: '03',
-    category: 'YOUTUBE CONTENT PROJECT',
-    title: 'Clip-Tales',
-    platform: 'YouTube',
-    format: 'Short-Form Experiments • Narrative Clips',
-    description:
-      'Creative short-form content and storytelling experiments designed for digital audiences.',
-    showcase: [
-      'Creative hooks & pacing',
-      'Visual narrative framing',
-      'Audience-first scripting',
-      'Short-form experimentation',
-    ],
-    image: '/assets/projects/clip-tales.jpg',
-    imageAlt: 'Cinematic storyboard frames representing Clip-Tales YouTube storytelling project',
-    videoSrc: '', // Optional: e.g. '/assets/videos/clip-tales-preview.mp4'
-    liveUrl: '', // Placeholder: add Clip-Tales YouTube channel URL here
-    urlPlaceholderLabel: 'YouTube Channel Placeholder — Add Clip-Tales URL',
-    accentColor: 'lavender',
-    featured: false,
-  },
-  {
-    id: 'project-04',
-    number: '04',
-    category: 'DIGITAL BUSINESS PRESENCE',
+    category: 'DIGITAL BRAND & WEB PRESENCE',
     title: '3RootRealty',
     platform: 'Web Project',
     format: 'Digital Brand & Website Presentation',
     description:
-      'A digital website project focused on presenting business information and establishing an online presence.',
+      'Structured core brand messaging, service positioning, and responsive visual layout for a real estate company’s online presence to support customer engagement and lead generation.',
     showcase: [
-      'Brand information architecture',
-      'Digital presence design',
-      'Visual hierarchy & clarity',
-      'Responsive web presentation',
+      'Brand messaging & positioning',
+      'Responsive visual presentation',
+      'Search-friendly structure & metadata',
+      'Lead-generation UX',
     ],
     image: '/assets/projects/3root-realty.jpg',
     imageAlt: 'Modern architectural visual presentation for the 3RootRealty digital website project',
     videoSrc: '',
-    liveUrl: '', // Placeholder: add 3RootRealty website URL here
-    urlPlaceholderLabel: 'Website Link Placeholder — Add 3RootRealty URL',
-    accentColor: 'lime',
+    liveUrl: 'https://3rootrealty.in',
+    urlPlaceholderLabel: 'Visit 3RootRealty',
+    accentColor: 'lavender',
     featured: false,
   },
 ];
@@ -230,7 +212,6 @@ export const featuredProjects = [
 /**
  * CREATIVE TOOLKIT
  * Presented as tools and creative workflows (no proficiency percentages).
- * Note: Add `{ name: 'Canva', ... }` here if confirmed as used.
  */
 export const toolkitData = {
   eyebrow: '03 / STUDIO STACK',
@@ -263,16 +244,16 @@ export const toolkitData = {
       badge: 'Character Lab',
     },
     {
-      name: 'AI Image Generation',
-      category: 'Visual Direction',
-      workflow: 'Consistent character styling, storyboard frames, thumbnails, and editorial aesthetics.',
-      badge: 'Visual Craft',
+      name: 'CapCut',
+      category: 'Video Editing & Pacing',
+      workflow: 'Short-form rhythm cuts, retention pacing, captions, transitions, and audio sync for Reels.',
+      badge: 'Post-Production',
     },
     {
-      name: 'AI Video Generation',
-      category: 'Short-Form Production',
-      workflow: 'End-to-end prompt-to-reel assembly tailored for Instagram Reels and YouTube Shorts.',
-      badge: 'Reel Production',
+      name: 'Canva',
+      category: 'Cover Graphics & Brand Design',
+      workflow: 'Scroll-stopping reel covers, thumbnails, social layouts, and cohesive visual templates.',
+      badge: 'Visual Design',
     },
   ],
 };
@@ -290,8 +271,9 @@ export const capabilitiesData = {
       items: [
         'Content ideation',
         'Short-form video concepts',
-        'Instagram and YouTube content',
+        'Instagram Reels & short-form video',
         'Storytelling and scripts',
+        'Content calendars & caption copywriting',
       ],
     },
     {
@@ -316,37 +298,56 @@ export const capabilitiesData = {
         'Online brand presentation',
       ],
     },
+    {
+      number: '04',
+      title: 'ANALYTICS & GROWTH',
+      accent: 'lime',
+      items: [
+        'Instagram Insights',
+        'Engagement rate optimization',
+        'A/B hook & thumbnail testing',
+        'Organic reach strategy',
+      ],
+    },
   ],
 };
 
 export const experienceData = {
   eyebrow: '05 / BACKGROUND',
   heading: 'Professional Experience',
-  note: 'Approximately four years of professional experience across digital platforms, user-facing products, and collaborative delivery—providing a strong foundation for digital marketing and content production.',
+  note: '3.8+ years of professional experience across digital platforms, user-facing products, and collaborative delivery—providing a strong foundation for digital marketing and content production.',
   timeline: [
     {
-      period: 'May 2021 – January 2023',
-      title: 'Digital Product & Platform Projects',
-      focus: 'Platform Delivery & Collaboration',
+      period: '2025 – Present',
+      title: 'Freelance AI Content Creator & Digital Brand Consultant',
+      focus: 'Independent Projects & Client Work',
       summary:
-        'Contributed to digital platform initiatives and user-facing web experiences, collaborating across product teams on structured delivery, usability, and clear digital communication.',
-      tags: ['Digital Platforms', 'User-Facing Delivery', 'Team Collaboration'],
+        'Developing short-form social media video concepts, dialogue-driven scripts, AI visual workflows, and client web presences focused on audience engagement and brand clarity.',
+      tags: ['AI Content Creation', 'Short-Form Video', 'Digital Brand Presence'],
     },
     {
-      period: 'February 2023 – July 2023',
-      title: 'Digital Product & User Experience Projects',
-      focus: 'User Experience & Interface Presentation',
+      period: 'Jan 2024 – Jul 2025',
+      title: 'Senior UI Engineer — Cogniquest.ai',
+      focus: 'Product UX & Team Leadership',
       summary:
-        'Focused on user-facing workflows, responsive presentation, and cross-functional project coordination to make digital touchpoints intuitive, cohesive, and engaging.',
-      tags: ['User Experience', 'Project Coordination', 'Visual Presentation'],
+        'Led user-facing digital product experiences, visual consistency, and a team of 3 frontend developers across interactive dashboards and engagement flows.',
+      tags: ['Product UX', 'Team Leadership', 'Visual Consistency'],
     },
     {
-      period: 'January 2024 – September 2025',
-      title: 'Digital Product & Content Experience Projects',
-      focus: 'Digital Experience, Coordination & Mentoring',
+      period: 'Feb 2023 – Jul 2023',
+      title: 'Frontend Developer (Contractor) — HyperAffix',
+      focus: 'Hospitality & Web Experience',
       summary:
-        'Led and supported digital product and content-oriented experiences, bridging technical execution with creative presentation while mentoring peers and coordinating project milestones.',
-      tags: ['Content Experience', 'Project Coordination', 'Mentoring'],
+        'Built responsive user-facing layouts and cohesive brand presentation for a homestay platform while mentoring junior developers.',
+      tags: ['Responsive UX', 'Brand Presentation', 'Mentoring'],
+    },
+    {
+      period: 'May 2021 – Jan 2023',
+      title: 'Associate Software Engineer — Accenture',
+      focus: 'Enterprise Digital Delivery',
+      summary:
+        'Supported structured enterprise digital workflows, stakeholder requirements, and cross-functional quality delivery.',
+      tags: ['Digital Workflows', 'Stakeholder Alignment', 'Cross-Functional Delivery'],
     },
   ],
 };
@@ -356,5 +357,6 @@ export const contactData = {
   heading: 'Have a Project or Opportunity in Mind?',
   supportingText:
     "I'm open to opportunities in social media marketing, AI content creation, digital marketing and creative projects.",
+  languages: 'English • Hindi • Odia',
   ctaLabel: 'Send an Email',
 };
