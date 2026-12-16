@@ -20,6 +20,27 @@ export default function Footer() {
               {item.label}
             </a>
           ))}
+          <a
+            href={personalInfo.instagram}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            Instagram (@monali_tales)
+          </a>
+          <a
+            href={personalInfo.linkedin}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            LinkedIn
+          </a>
+          <a
+            href={personalInfo.github}
+            target="_blank"
+            rel="noopener noreferrer"
+          >
+            GitHub
+          </a>
         </nav>
 
         <a href="#top" className="footer-top-btn" aria-label="Back to top">

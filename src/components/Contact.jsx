@@ -54,6 +54,19 @@ export default function Contact() {
             </a>
 
             <a
+              href={personalInfo.instagram}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="contact-item"
+            >
+              <div>
+                <span className="contact-item-label">Instagram</span>
+                <span className="contact-item-value">@monali_tales</span>
+              </div>
+              <span aria-hidden="true">↗</span>
+            </a>
+
+            <a
               href={personalInfo.linkedin}
               target="_blank"
               rel="noopener noreferrer"
